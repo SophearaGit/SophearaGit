@@ -4,15 +4,15 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Based%20in-Phnom%20Penh-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff" alt="Based in Phnom Penh" />
-<img src="https://img.shields.io/badge/Focus-Laravel%20%2B%20React-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff" alt="Focus: Laravel + React" />
-<img src="https://img.shields.io/badge/Mindset-Plan%20%C2%B7%20Build%20%C2%B7%20Launch-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff" alt="Mindset: Plan, Build, Launch" />
+<img src="https://img.shields.io/badge/Based%20in-Phnom%20Penh-0c1510?style=flat-square&labelColor=0c1510&color=3ddc84" alt="Based in Phnom Penh" />
+<img src="https://img.shields.io/badge/Focus-Laravel%20%2B%20React-0c1510?style=flat-square&labelColor=0c1510&color=3ddc84" alt="Focus: Laravel + React" />
+<img src="https://img.shields.io/badge/Mindset-Plan%20%C2%B7%20Build%20%C2%B7%20Launch-0c1510?style=flat-square&labelColor=0c1510&color=3ddc84" alt="Mindset: Plan, Build, Launch" />
 
-<a href="https://seth-sopheara-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-1a1230?style=flat-square&labelColor=1a1230&color=ff7ad9&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/seth-sopheara-900abb2a7"><img src="https://img.shields.io/badge/LinkedIn-Connect-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/SophearaGit?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://t.me/userheara"><img src="https://img.shields.io/badge/Telegram-Message-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="mailto:sethsopheara@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://seth-sopheara-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0c1510?style=flat-square&labelColor=0c1510&color=d4af37&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/seth-sopheara-900abb2a7"><img src="https://img.shields.io/badge/LinkedIn-Connect-0c1510?style=flat-square&labelColor=0c1510&color=3ddc84&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/SophearaGit?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0c1510?style=flat-square&labelColor=0c1510&color=3ddc84&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://t.me/userheara"><img src="https://img.shields.io/badge/Telegram-Message-0c1510?style=flat-square&labelColor=0c1510&color=3ddc84&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:sethsopheara@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0c1510?style=flat-square&labelColor=0c1510&color=3ddc84&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -166,8 +166,8 @@ More projects, screenshots, certificates and my CV are on my **[portfolio](https
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SophearaGit&show_icons=true&theme=dracula&hide_border=true&count_private=true&bg_color=0f0a1c&title_color=9b6dff&icon_color=ff7ad9" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SophearaGit&layout=compact&theme=dracula&hide_border=true&bg_color=0f0a1c&title_color=9b6dff" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SophearaGit&show_icons=true&theme=dark&hide_border=true&count_private=true&bg_color=060b08&title_color=3ddc84&icon_color=d4af37&text_color=9db8a8" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SophearaGit&layout=compact&theme=dark&hide_border=true&bg_color=060b08&title_color=3ddc84" alt="Top languages" />
 
 </div>
 
