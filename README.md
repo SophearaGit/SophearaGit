@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Seth Sopheara · Full-Stack Web Developer" width="100%" />
+<img src="assets/banner.svg?v=2" alt="Seth Sopheara · Full-Stack Web Developer" width="100%" />
 
 <br/>
 
@@ -67,16 +67,16 @@ All six are live websites. Click a card to open the project.
 
 <table>
 <tr>
-<td width="50%"><a href="https://ictcenter.blog"><img src="assets/project-01.svg" alt="ICT Center Website" width="100%" /></a></td>
-<td width="50%"><a href="https://ictskills.center"><img src="assets/project-02.svg" alt="LMS + Ecommerce" width="100%" /></a></td>
+<td width="50%"><a href="https://ictcenter.blog"><img src="assets/project-01.svg?v=2" alt="ICT Center Website" width="100%" /></a></td>
+<td width="50%"><a href="https://ictskills.center"><img src="assets/project-02.svg?v=2" alt="LMS + Ecommerce" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://zcomus.site"><img src="assets/project-03.svg" alt="Zcomus Marketplace" width="100%" /></a></td>
-<td width="50%"><a href="https://greyon.site"><img src="assets/project-04.svg" alt="Greyon Apartel Booking" width="100%" /></a></td>
+<td width="50%"><a href="https://zcomus.site"><img src="assets/project-03.svg?v=2" alt="Zcomus Marketplace" width="100%" /></a></td>
+<td width="50%"><a href="https://greyon.site"><img src="assets/project-04.svg?v=2" alt="Greyon Apartel Booking" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://supplecare.fun"><img src="assets/project-05.svg" alt="SuppleCare" width="100%" /></a></td>
-<td width="50%"><a href="https://bongkan.fun"><img src="assets/project-06.svg" alt="Bongkan Invoice Maker" width="100%" /></a></td>
+<td width="50%"><a href="https://supplecare.fun"><img src="assets/project-05.svg?v=2" alt="SuppleCare" width="100%" /></a></td>
+<td width="50%"><a href="https://bongkan.fun"><img src="assets/project-06.svg?v=2" alt="Bongkan Invoice Maker" width="100%" /></a></td>
 </tr>
 </table>
 
