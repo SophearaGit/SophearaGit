@@ -1,82 +1,185 @@
 <div align="center">
 
-# Hi, I'm Seth Sopheara (Raa) 👋
+<img src="assets/banner.svg" alt="Seth Sopheara · Full-Stack Web Developer" width="100%" />
 
-### Full-Stack Web Developer · Laravel & React
+<br/>
 
-I build websites and learning platforms end to end, from the MySQL database to a fast, responsive interface.
+<img src="https://img.shields.io/badge/Based%20in-Phnom%20Penh-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff" alt="Based in Phnom Penh" />
+<img src="https://img.shields.io/badge/Focus-Laravel%20%2B%20React-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff" alt="Focus: Laravel + React" />
+<img src="https://img.shields.io/badge/Mindset-Plan%20%C2%B7%20Build%20%C2%B7%20Launch-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff" alt="Mindset: Plan, Build, Launch" />
 
-📍 Phnom Penh, Cambodia &nbsp;·&nbsp; 🎓 Software Development, Norton University &nbsp;·&nbsp; 💼 ICT Professional Training Center
-
-<a href="https://seth-sopheara-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-seth--sopheara--portfolio.vercel.app-e5484d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-
-<a href="https://t.me/userheara"><img src="https://img.shields.io/badge/Telegram-userheara-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://www.linkedin.com/in/seth-sopheara-900abb2a7"><img src="https://img.shields.io/badge/LinkedIn-Seth%20Sopheara-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.facebook.com/share/15QhYWCmNU2/"><img src="https://img.shields.io/badge/Facebook-Seth%20Sopheara-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" /></a>
-<a href="https://www.instagram.com/sopheara_seth15/"><img src="https://img.shields.io/badge/Instagram-sopheara__seth15-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="mailto:sethsopheara@gmail.com"><img src="https://img.shields.io/badge/Email-sethsopheara@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://seth-sopheara-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-1a1230?style=flat-square&labelColor=1a1230&color=ff7ad9&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/seth-sopheara-900abb2a7"><img src="https://img.shields.io/badge/LinkedIn-Connect-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/SophearaGit?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://t.me/userheara"><img src="https://img.shields.io/badge/Telegram-Message-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:sethsopheara@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-1a1230?style=flat-square&labelColor=1a1230&color=9b6dff&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-## 👨‍💻 About me
+## ✦ About Me
 
-- 🌐 **Full-Stack Web Developer, Project Manager and Content Creator** at ICT Professional Training Center, Phnom Penh. I built and launched the center's website end to end.
-- 🎓 Studying **Software Development** at Norton University (since 2021).
-- 🧑‍🏫 Former **Teacher Assistant Intern** at ANT Technology Training Center, where I taught HTML, CSS and JavaScript.
-- 🏛️ Former **Frontend Web Developer** at the Ministry of Post and Telecommunications (MPTC).
-- 🎯 Goal: grow as a full-stack developer who builds reliable, easy-to-use web platforms that help people learn and businesses grow.
-- 🗣️ Languages: Khmer (native) · English (advanced)
+I'm **Seth Sopheara (Raa)**, a **full-stack web developer** based in Phnom Penh, Cambodia. I work at **ICT Professional Training Center** as a Full-Stack Web Developer, Project Manager and Content Creator, and I'm studying **Software Development at Norton University**.
 
-## 🛠️ Tech stack
+I enjoy building websites and learning platforms end to end: planning what people need, shaping the MySQL database, writing the Laravel and React code, and launching it live. My projects serve real users, in English and Khmer.
 
-<div align="center">
+Outside coding, teaching HTML, CSS and JavaScript as a teaching assistant taught me to explain technical ideas clearly. I also make short videos for the training center.
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,react,nodejs,tailwind,bootstrap,jquery,mysql,sqlite&perline=12" alt="Tech stack" />
+---
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,vite,vercel,figma&perline=12" alt="Tools" />
+## 🛠️ Tech Stack
 
-</div>
+### Languages & Markup
 
-**Languages:** HTML · CSS · JavaScript · PHP  
-**Frameworks:** Laravel · Blade · React · Node.js · Bootstrap · Tailwind CSS · jQuery  
-**Databases:** MySQL · SQLite  
-**Tools:** VS Code · Laragon · XAMPP · IntelliJ IDEA · Canva
+<img src="https://skillicons.dev/icons?i=php,js,html,css&theme=dark" alt="Languages" />
 
-## 🚀 Featured projects
+**Programming:** `PHP` · `JavaScript`  
+**Markup & styling:** `HTML5` · `CSS3`
 
-| Project | What it is | Link |
+### Frameworks & Libraries
+
+<img src="https://skillicons.dev/icons?i=laravel,react,nodejs,tailwind,bootstrap,jquery&theme=dark" alt="Frameworks" />
+
+`Laravel` · `Blade` · `React` · `Node.js` · `Tailwind CSS` · `Bootstrap` · `jQuery`
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="Databases" />
+
+`MySQL` · `SQLite`
+
+### IDEs & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=vscode,idea,git,github,vite&theme=dark" alt="Tools" />
+
+`Visual Studio Code` · `IntelliJ IDEA` · `Laragon` · `XAMPP` · `Git` · `GitHub` · `Vite` · `Canva`
+
+### Technical Foundations
+
+`Full-Stack Development` · `Authentication & Roles` · `CRUD & Admin Panels` · `MySQL Database Design` · `Responsive Design` · `Bilingual Websites (English + Khmer)` · `Website Testing`
+
+---
+
+## 📂 Featured Projects
+
+All six are live websites. Click a card to open the project.
+
+<table>
+<tr>
+<td width="50%"><a href="https://ictcenter.blog"><img src="assets/project-01.svg" alt="ICT Center Website" width="100%" /></a></td>
+<td width="50%"><a href="https://ictskills.center"><img src="assets/project-02.svg" alt="LMS + Ecommerce" width="100%" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://zcomus.site"><img src="assets/project-03.svg" alt="Zcomus Marketplace" width="100%" /></a></td>
+<td width="50%"><a href="https://greyon.site"><img src="assets/project-04.svg" alt="Greyon Apartel Booking" width="100%" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://supplecare.fun"><img src="assets/project-05.svg" alt="SuppleCare" width="100%" /></a></td>
+<td width="50%"><a href="https://bongkan.fun"><img src="assets/project-06.svg" alt="Bongkan Invoice Maker" width="100%" /></a></td>
+</tr>
+</table>
+
+<details>
+<summary><b>✦ ICT Center Website — Features & technical highlights</b></summary>
+
+<br/>
+
+- Students browse IT short courses, view schedules and prices, and register online.
+- Built and launched end to end, and I still maintain it as the center's developer.
+- Stack: HTML, CSS, Bootstrap, JavaScript, Laravel, Blade and MySQL.
+
+</details>
+
+<details>
+<summary><b>✦ LMS + Ecommerce — Features & technical highlights</b></summary>
+
+<br/>
+
+- Full-stack learning management system and online shop for CAIT Digitalization students.
+- Built independently as my Norton University thesis.
+- Stack: HTML, CSS, Bootstrap, JavaScript, Laravel, Blade and MySQL.
+
+</details>
+
+<details>
+<summary><b>✦ Zcomus Marketplace — Features & technical highlights</b></summary>
+
+<br/>
+
+- Online marketplace for Cambodia: shoppers browse products and local shops.
+- Vendors can open their own shop.
+- Works in English and Khmer, with USD and riel prices.
+
+</details>
+
+<details>
+<summary><b>✦ Greyon Apartel Booking — Features & technical highlights</b></summary>
+
+<br/>
+
+- Guests browse rooms and check availability for hotels and serviced apartments.
+- Staff manage reservations, rooms and prices from an admin panel.
+- Stack: Laravel, React and MySQL.
+
+</details>
+
+<details>
+<summary><b>✦ SuppleCare — Features & technical highlights</b></summary>
+
+<br/>
+
+- Reads photos of supplement bottles and builds a daily schedule with reminders and timing warnings.
+- Includes a gut-friendly meal plan, a calendar and a printable plan.
+- English and Khmer, with an admin side to manage the supplement catalog.
+- Stack: Laravel, MySQL and JavaScript.
+
+</details>
+
+<details>
+<summary><b>✦ Bongkan Invoice Maker — Features & technical highlights</b></summary>
+
+<br/>
+
+- Made for small online shops in Cambodia: fill a short form and watch the invoice update live.
+- Download the invoice to send to customers, in English and Khmer.
+- Totals in riel and dollars.
+- Stack: Laravel, MySQL and JavaScript.
+
+</details>
+
+More projects, screenshots, certificates and my CV are on my **[portfolio](https://seth-sopheara-portfolio.vercel.app)**.
+
+---
+
+## 💼 Experience
+
+| When | Role | Where |
 | --- | --- | --- |
-| **ICT Center Website** | Students browse IT short courses, view schedules and prices, and register online. | [ictcenter.blog](https://ictcenter.blog) |
-| **Learning Management System + Ecommerce** | Full-stack learning management system and online shop for CAIT Digitalization students, built independently as my Norton University thesis. | [ictskills.center](https://ictskills.center) |
-| **Zcomus Online Marketplace** | Online marketplace for Cambodia: shoppers browse products and local shops, vendors open their own shop. English and Khmer, USD and riel. | [zcomus.site](https://zcomus.site) |
-| **Greyon Apartel Booking** | Booking site for hotels and serviced apartments, with an admin panel for reservations, rooms and prices (Laravel, React, MySQL). | [greyon.site](https://greyon.site) |
-| **SuppleCare** | Free app that reads supplement photos and builds a daily schedule with reminders. English and Khmer. | [supplecare.fun](https://supplecare.fun) |
-| **Bongkan Invoice Maker** | Invoice maker for small online shops in Cambodia, with a live preview and downloadable invoice. English and Khmer. | [bongkan.fun](https://bongkan.fun) |
-| **React Investment Calculator** | Interactive investment calculator in React. | [Live demo](https://react-investment-calculator-raa.vercel.app) |
-| **Tic-Tac-Toe-Raa** · **The Almost Final Countdown** | Small React games. | [Tic-Tac-Toe](https://tic-tac-toe-raa.vercel.app) · [Countdown](https://count-down-game-raa.vercel.app) |
+| Feb 2026 – Present | Full-Stack Web Developer · Project Manager · Content Creator | ICT Professional Training Center, Phnom Penh |
+| Jan 2023 – Jan 2024 | Frontend Web Developer | Ministry of Post and Telecommunications (MPTC), Phnom Penh |
+| Aug 2022 – Jan 2023 | Teacher Assistant Intern | ANT Technology Training Center, Phnom Penh |
 
-➡️ See all projects, screenshots, certificates and my CV on my **[portfolio](https://seth-sopheara-portfolio.vercel.app)**.
+---
 
-## 📊 GitHub stats
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SophearaGit&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SophearaGit&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=SophearaGit&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SophearaGit&show_icons=true&theme=dracula&hide_border=true&count_private=true&bg_color=0f0a1c&title_color=9b6dff&icon_color=ff7ad9" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SophearaGit&layout=compact&theme=dracula&hide_border=true&bg_color=0f0a1c&title_color=9b6dff" alt="Top languages" />
 
 </div>
 
-## 🤝 Let's work together
+---
 
-I'm open to web development projects and collaboration: websites, Laravel back-ends, React interfaces and learning platforms.  
-The fastest way to reach me is **[Telegram](https://t.me/userheara)**, or send an email to [sethsopheara@gmail.com](mailto:sethsopheara@gmail.com).
+## 🤝 Let's Work Together
+
+I'm open to web projects and collaboration: websites, Laravel back-ends, React interfaces and learning platforms.  
+The fastest way to reach me is **[Telegram](https://t.me/userheara)**, or email [sethsopheara@gmail.com](mailto:sethsopheara@gmail.com).
 
 <div align="center">
 
-<sub>Built with ☕, Laravel and React · Phnom Penh, Cambodia 🇰🇭</sub>
+<sub>Plan · Build · Launch · Phnom Penh, Cambodia 🇰🇭</sub>
 
 </div>
