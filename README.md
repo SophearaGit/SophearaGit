@@ -50,10 +50,8 @@ More projects, screenshots, certificates and my CV are on my <a href="https://se
 
 <img src="assets/head-activity.svg?v=3" alt="Activity" width="100%" />
 
-<img src="https://streak-stats.demolab.com/?user=SophearaGit&theme=dark&hide_border=true&background=0d1117&ring=39d353&fire=e0b64f&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=39d353&sideLabels=8b949e&dates=8b949e" alt="GitHub streak" height="170" />
-<img src="https://github-readme-stats.vercel.app/api?username=SophearaGit&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=39d353&icon_color=e0b64f&text_color=c9d1d9" alt="GitHub stats" height="170" />
+<img src="https://streak-stats.demolab.com/?user=SophearaGit&theme=dark&hide_border=true&background=0d1117&ring=39d353&fire=e0b64f&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=39d353&sideLabels=8b949e&dates=8b949e" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SophearaGit&bg_color=0d1117&color=39d353&line=39d353&point=f0f6fc&area=true&area_color=39d353&hide_border=true&hide_title=true" alt="Contribution graph" width="100%" />
 
 <img src="assets/head-contact.svg?v=3" alt="Contact" width="100%" />
 
