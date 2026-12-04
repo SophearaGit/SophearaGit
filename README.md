@@ -4,7 +4,7 @@
 
 <a href="https://seth-sopheara-portfolio.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/seth-sopheara-900abb2a7">LinkedIn</a> · <a href="https://t.me/userheara">Telegram</a> · <a href="mailto:sethsopheara@gmail.com">Email</a>
 
-<img src="assets/about.svg?v=3" alt="About Seth Sopheara" width="100%" />
+<img src="assets/about.svg?v=4" alt="About Seth Sopheara" width="100%" />
 
 <img src="assets/stats.svg?v=3" alt="6 live sites, 3 workplaces, 4+ years building, 2 languages" width="100%" />
 
